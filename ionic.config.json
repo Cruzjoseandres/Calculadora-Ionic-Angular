@@ -1,0 +1,7 @@
+{
+  "name": "Componentes and grid",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
